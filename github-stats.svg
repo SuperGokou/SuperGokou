@@ -56,7 +56,7 @@
 
       }
       to {
-        stroke-dasharray: 224.50,2000;
+        stroke-dasharray: 224.57,2000;
       }
     }
 

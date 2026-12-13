@@ -56,7 +56,7 @@
 
       }
       to {
-        stroke-dasharray: 224.57,2000;
+        stroke-dasharray: 226.01,2000;
       }
     }
 
@@ -137,7 +137,7 @@
 
             <g class="rank-text">
                 <text x="-10" y="7" dy=".35em" text-anchor="middle">
-                    A++
+                    S-
                 </text>
             </g>
         </g>
@@ -195,7 +195,7 @@
                     </svg>
 
                     <text class="stat bold" x="25" y="12.5">Contributed to:</text>
-                    <text class="stat" x="160" y="12.5" data-testid="contribs">44</text>
+                    <text class="stat" x="160" y="12.5" data-testid="contribs">42</text>
                 </g>
             </g>
         </svg>
